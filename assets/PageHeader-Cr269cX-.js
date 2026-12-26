@@ -1,0 +1,1 @@
+import{S as e}from"./index-CooafyEd.js";var t=e();function n({title:e,children:n}){return t.jsxs(`div`,{className:`wrap grid gap-6 pt-14 pb-12 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16 lg:pt-24 lg:pb-16`,children:[t.jsx(`h1`,{className:`max-w-[14ch] text-h1`,children:e}),t.jsx(`div`,{className:`max-w-[46ch] text-lead text-slate`,children:n})]})}export{n as t};

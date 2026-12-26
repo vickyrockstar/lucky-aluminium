@@ -1,0 +1,1 @@
+import{I as e,N as t}from"./index-CooafyEd.js";var n=e(t(),1);function r({margin:e=`0px 0px -12% 0px`,enabled:t=!0}={}){let r=n.useRef(null),[i,a]=n.useState(!1);return n.useEffect(()=>{if(!t||i||!r.current)return;let n=new IntersectionObserver(([e])=>e.isIntersecting&&a(!0),{rootMargin:e});return n.observe(r.current),()=>n.disconnect()},[t,i,e]),[r,i]}export{r as t};

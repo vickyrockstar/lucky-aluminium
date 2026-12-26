@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vickyrockstar.github.io/lucky-aluminium/sitemap.xml
